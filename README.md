@@ -1,16 +1,14 @@
-## Hi there 👋
+# Salvatore Usai
 
-<!--
-**salusai/salusai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer focused on PostgreSQL, backend development and database engineering.
 
-Here are some ideas to get you started:
+## Technical interests
+- PostgreSQL schema and data migrations
+- Multi-tenant database architectures and Row-Level Security
+- Go microservices and backend systems
+- Database automation and performance optimisation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+Go · PostgreSQL · SQL · Docker · Kubernetes · Linux · Kafka
+
+Currently exploring PostgreSQL schema tooling, migration safety and database internals.
